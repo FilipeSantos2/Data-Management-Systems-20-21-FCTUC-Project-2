@@ -1,0 +1,42 @@
+ALTER TABLE customer ADD column lixo char(2);
+
+COPY customer
+FROM 'C:\School3\4_2\SGD\ssb-dbgen-master 2\Example\customer.tbl' DELIMITER '|';
+
+ALTER TABLE customer Drop column lixo;
+
+-------------------------------------------------------------------------------
+
+ALTER TABLE date ADD column lixo char(2);
+
+COPY date
+FROM 'C:\School3\4_2\SGD\ssb-dbgen-master 2\Example\date.tbl' DELIMITER '|';
+
+ALTER TABLE date Drop column lixo;
+
+-------------------------------------------------------------------------------
+
+ALTER TABLE lineorder ADD column lixo char(2);
+
+COPY lineorder
+FROM 'C:\School3\4_2\SGD\ssb-dbgen-master 2\Example\lineorder.tbl' DELIMITER '|';
+
+ALTER TABLE lineorder Drop column lixo;
+
+-------------------------------------------------------------------------------
+
+ALTER TABLE part ADD column lixo char(2);
+
+COPY part
+FROM 'C:\School3\4_2\SGD\ssb-dbgen-master 2\Example\part.tbl' DELIMITER '|';
+
+ALTER TABLE part Drop column lixo;
+
+-------------------------------------------------------------------------------
+
+ALTER TABLE supplier ADD column lixo char(2);
+
+COPY supplier
+FROM 'C:\School3\4_2\SGD\ssb-dbgen-master 2\Example\supplier.tbl' DELIMITER '|';
+
+ALTER TABLE supplier Drop column lixo;
